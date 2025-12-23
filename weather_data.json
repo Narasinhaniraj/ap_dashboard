@@ -1,0 +1,236 @@
+[
+  {
+    "District": "Anantapur",
+    "Current Temp (\u00b0C)": 20.5,
+    "Current Humidity (%)": 67,
+    "24h Min Temp (\u00b0C)": 14.8,
+    "24h Max Temp (\u00b0C)": 27.4,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:22"
+  },
+  {
+    "District": "Chittoor",
+    "Current Temp (\u00b0C)": 20.4,
+    "Current Humidity (%)": 80,
+    "24h Min Temp (\u00b0C)": 14.5,
+    "24h Max Temp (\u00b0C)": 26.5,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:24"
+  },
+  {
+    "District": "Tirupati",
+    "Current Temp (\u00b0C)": 20.1,
+    "Current Humidity (%)": 84,
+    "24h Min Temp (\u00b0C)": 14.8,
+    "24h Max Temp (\u00b0C)": 27.1,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:26"
+  },
+  {
+    "District": "Sri Sathya Sai",
+    "Current Temp (\u00b0C)": 20.1,
+    "Current Humidity (%)": 67,
+    "24h Min Temp (\u00b0C)": 13.3,
+    "24h Max Temp (\u00b0C)": 27.0,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:28"
+  },
+  {
+    "District": "YSR Kadapa",
+    "Current Temp (\u00b0C)": 20.2,
+    "Current Humidity (%)": 82,
+    "24h Min Temp (\u00b0C)": 15.9,
+    "24h Max Temp (\u00b0C)": 28.4,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:29"
+  },
+  {
+    "District": "Kurnool",
+    "Current Temp (\u00b0C)": 22.8,
+    "Current Humidity (%)": 63,
+    "24h Min Temp (\u00b0C)": 16.8,
+    "24h Max Temp (\u00b0C)": 29.1,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:31"
+  },
+  {
+    "District": "Nandyal",
+    "Current Temp (\u00b0C)": 23.4,
+    "Current Humidity (%)": 63,
+    "24h Min Temp (\u00b0C)": 16.2,
+    "24h Max Temp (\u00b0C)": 29.8,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:33"
+  },
+  {
+    "District": "Sri Balaji",
+    "Current Temp (\u00b0C)": 20.5,
+    "Current Humidity (%)": 81,
+    "24h Min Temp (\u00b0C)": 15.5,
+    "24h Max Temp (\u00b0C)": 27.9,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:34"
+  },
+  {
+    "District": "Annamayya",
+    "Current Temp (\u00b0C)": 21.9,
+    "Current Humidity (%)": 70,
+    "24h Min Temp (\u00b0C)": 16.6,
+    "24h Max Temp (\u00b0C)": 27.1,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:36"
+  },
+  {
+    "District": "Nellore",
+    "Current Temp (\u00b0C)": 22.4,
+    "Current Humidity (%)": 85,
+    "24h Min Temp (\u00b0C)": 20.1,
+    "24h Max Temp (\u00b0C)": 27.8,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:38"
+  },
+  {
+    "District": "Prakasam",
+    "Current Temp (\u00b0C)": 22.2,
+    "Current Humidity (%)": 69,
+    "24h Min Temp (\u00b0C)": 15.9,
+    "24h Max Temp (\u00b0C)": 29.8,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:40"
+  },
+  {
+    "District": "Bapatla",
+    "Current Temp (\u00b0C)": 21.8,
+    "Current Humidity (%)": 85,
+    "24h Min Temp (\u00b0C)": 17.2,
+    "24h Max Temp (\u00b0C)": 29.3,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:42"
+  },
+  {
+    "District": "Guntur",
+    "Current Temp (\u00b0C)": 22.4,
+    "Current Humidity (%)": 76,
+    "24h Min Temp (\u00b0C)": 17.8,
+    "24h Max Temp (\u00b0C)": 29.3,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:44"
+  },
+  {
+    "District": "Palnadu",
+    "Current Temp (\u00b0C)": 22.5,
+    "Current Humidity (%)": 67,
+    "24h Min Temp (\u00b0C)": 16.0,
+    "24h Max Temp (\u00b0C)": 29.2,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:46"
+  },
+  {
+    "District": "Krishna",
+    "Current Temp (\u00b0C)": 20.4,
+    "Current Humidity (%)": 87,
+    "24h Min Temp (\u00b0C)": 17.3,
+    "24h Max Temp (\u00b0C)": 29.5,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:48"
+  },
+  {
+    "District": "NTR",
+    "Current Temp (\u00b0C)": 21.7,
+    "Current Humidity (%)": 76,
+    "24h Min Temp (\u00b0C)": 17.4,
+    "24h Max Temp (\u00b0C)": 29.9,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:49"
+  },
+  {
+    "District": "Eluru",
+    "Current Temp (\u00b0C)": 22.9,
+    "Current Humidity (%)": 70,
+    "24h Min Temp (\u00b0C)": 17.1,
+    "24h Max Temp (\u00b0C)": 29.0,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:51"
+  },
+  {
+    "District": "West Godavari",
+    "Current Temp (\u00b0C)": 22.2,
+    "Current Humidity (%)": 72,
+    "24h Min Temp (\u00b0C)": 18.5,
+    "24h Max Temp (\u00b0C)": 29.5,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:53"
+  },
+  {
+    "District": "East Godavari",
+    "Current Temp (\u00b0C)": 23.2,
+    "Current Humidity (%)": 72,
+    "24h Min Temp (\u00b0C)": 19.5,
+    "24h Max Temp (\u00b0C)": 29.5,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:55"
+  },
+  {
+    "District": "Kakinada",
+    "Current Temp (\u00b0C)": 21.6,
+    "Current Humidity (%)": 85,
+    "24h Min Temp (\u00b0C)": 18.7,
+    "24h Max Temp (\u00b0C)": 27.7,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:57"
+  },
+  {
+    "District": "Konaseema",
+    "Current Temp (\u00b0C)": 21.1,
+    "Current Humidity (%)": 85,
+    "24h Min Temp (\u00b0C)": 18.8,
+    "24h Max Temp (\u00b0C)": 28.8,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:07:58"
+  },
+  {
+    "District": "Alluri Sitharama Raju",
+    "Current Temp (\u00b0C)": 20.4,
+    "Current Humidity (%)": 83,
+    "24h Min Temp (\u00b0C)": 16.1,
+    "24h Max Temp (\u00b0C)": 28.7,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:08:00"
+  },
+  {
+    "District": "Visakhapatnam",
+    "Current Temp (\u00b0C)": 20.4,
+    "Current Humidity (%)": 81,
+    "24h Min Temp (\u00b0C)": 15.5,
+    "24h Max Temp (\u00b0C)": 27.9,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:08:02"
+  },
+  {
+    "District": "Anakapalli",
+    "Current Temp (\u00b0C)": 20.5,
+    "Current Humidity (%)": 79,
+    "24h Min Temp (\u00b0C)": 15.5,
+    "24h Max Temp (\u00b0C)": 29.6,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:08:03"
+  },
+  {
+    "District": "Vizianagaram",
+    "Current Temp (\u00b0C)": 18.6,
+    "Current Humidity (%)": 84,
+    "24h Min Temp (\u00b0C)": 13.3,
+    "24h Max Temp (\u00b0C)": 27.6,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:08:05"
+  },
+  {
+    "District": "Srikakulam",
+    "Current Temp (\u00b0C)": 19.7,
+    "Current Humidity (%)": 90,
+    "24h Min Temp (\u00b0C)": 15.2,
+    "24h Max Temp (\u00b0C)": 27.6,
+    "Max Rain Prob (%)": 0,
+    "Updated At (IST)": "2025-12-23 21:08:08"
+  }
+]

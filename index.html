@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+       
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andhra Pradesh Weather Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-cloud-sun"></i> Andhra Pradesh Weather Dashboard</h1>
+            <p>Real-time weather data for all 26 districts | Updated: Tue, 23 Dec 2025 08:29:31 PM, IST</p>
+        </div>
+        
+        <div class="cards">
+            <div class="card">
+                <h3><i class="fas fa-thermometer-half"></i> State Temperature Range</h3>
+                <div class="card-value">18.6&deg;C / 23.4&deg;C</div>
+                <p>Minimum and maximum current temperatures across all Andhra Pradesh districts</p>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-cloud-rain"></i> Rain Forecast (Next 24h)</h3>
+                <div class="card-value">0 districts high (>70%), 0 moderate (30-70%), 26 low (<30%)</div>
+                <p>Distribution of rain probability across all districts</p>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-clock"></i> Current Date & Time</h3>
+                <div class="card-value" id="current-time">Tue, 23 Dec 2025 08:29:31 PM, IST</div>
+                <p>Indian Standard Time (IST)</p>
+            </div>
+        </div>
+        
+        <div class="table-container">
+            <h2><i class="fas fa-table"></i> District-wise Weather Data</h2>
+            <div class="table-info">
+                Showing 26 districts | <i class="fas fa-info-circle"></i> Click rows to highlight
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>District Name</th>
+                            <th>Current Temp (Â°C)</th>
+                            <th>Humidity (%)</th>
+                            <th>24h Min Temp (Â°C)</th>
+                            <th>24h Max Temp (Â°C)</th>
+                            <th>Max Rain Probability (%)</th>
+                            <th>Updated At (IST)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+        <tr >
+            <td>Anantapur</td>
+            <td>21.2</td>
+            <td>64</td>
+            <td>14.8</td>
+            <td>27.4</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:37</td>
+        </tr>
+        
+        <tr >
+            <td>Chittoor</td>
+            <td>20.8</td>
+            <td>77</td>
+            <td>14.5</td>
+            <td>26.5</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:38</td>
+        </tr>
+        
+        <tr >
+            <td>Tirupati</td>
+            <td>20.6</td>
+            <td>81</td>
+            <td>14.8</td>
+            <td>27.1</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:40</td>
+        </tr>
+        
+        <tr >
+            <td>Sri Sathya Sai</td>
+            <td>20.6</td>
+            <td>64</td>
+            <td>13.3</td>
+            <td>27.0</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:42</td>
+        </tr>
+        
+        <tr >
+            <td>YSR Kadapa</td>
+            <td>21.3</td>
+            <td>77</td>
+            <td>15.9</td>
+            <td>28.4</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:44</td>
+        </tr>
+        
+        <tr >
+            <td>Kurnool</td>
+            <td>23.5</td>
+            <td>60</td>
+            <td>16.8</td>
+            <td>29.1</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:46</td>
+        </tr>
+        
+        <tr >
+            <td>Nandyal</td>
+            <td>23.8</td>
+            <td>63</td>
+            <td>16.2</td>
+            <td>29.8</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:47</td>
+        </tr>
+        
+        <tr >
+            <td>Sri Balaji</td>
+            <td>21.1</td>
+            <td>78</td>
+            <td>15.5</td>
+            <td>27.9</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:49</td>
+        </tr>
+        
+        <tr >
+            <td>Annamayya</td>
+            <td>22.1</td>
+            <td>69</td>
+            <td>16.6</td>
+            <td>27.1</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:51</td>
+        </tr>
+        
+        <tr >
+            <td>Nellore</td>
+            <td>22.6</td>
+            <td>84</td>
+            <td>20.1</td>
+            <td>27.8</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:52</td>
+        </tr>
+        
+        <tr >
+            <td>Prakasam</td>
+            <td>23.1</td>
+            <td>64</td>
+            <td>15.9</td>
+            <td>29.8</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:55</td>
+        </tr>
+        
+        <tr >
+            <td>Bapatla</td>
+            <td>22.1</td>
+            <td>86</td>
+            <td>17.2</td>
+            <td>29.3</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:57</td>
+        </tr>
+        
+        <tr >
+            <td>Guntur</td>
+            <td>23.6</td>
+            <td>67</td>
+            <td>17.8</td>
+            <td>29.3</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:28:59</td>
+        </tr>
+        
+        <tr >
+            <td>Palnadu</td>
+            <td>22.6</td>
+            <td>67</td>
+            <td>16.0</td>
+            <td>29.2</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:00</td>
+        </tr>
+        
+        <tr >
+            <td>Krishna</td>
+            <td>21.4</td>
+            <td>81</td>
+            <td>17.3</td>
+            <td>29.5</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:12</td>
+        </tr>
+        
+        <tr >
+            <td>NTR</td>
+            <td>22.3</td>
+            <td>73</td>
+            <td>17.4</td>
+            <td>29.9</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:14</td>
+        </tr>
+        
+        <tr >
+            <td>Eluru</td>
+            <td>24.1</td>
+            <td>62</td>
+            <td>17.1</td>
+            <td>29.0</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:15</td>
+        </tr>
+        
+        <tr >
+            <td>West Godavari</td>
+            <td>23.0</td>
+            <td>65</td>
+            <td>18.5</td>
+            <td>29.5</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:17</td>
+        </tr>
+        
+        <tr >
+            <td>East Godavari</td>
+            <td>23.9</td>
+            <td>67</td>
+            <td>19.5</td>
+            <td>29.5</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:19</td>
+        </tr>
+        
+        <tr >
+            <td>Kakinada</td>
+            <td>21.6</td>
+            <td>85</td>
+            <td>18.7</td>
+            <td>27.7</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:21</td>
+        </tr>
+        
+        <tr >
+            <td>Konaseema</td>
+            <td>21.3</td>
+            <td>85</td>
+            <td>18.8</td>
+            <td>28.8</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:23</td>
+        </tr>
+        
+        <tr >
+            <td>Alluri Sitharama Raju</td>
+            <td>21.0</td>
+            <td>80</td>
+            <td>16.1</td>
+            <td>28.7</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:24</td>
+        </tr>
+        
+        <tr >
+            <td>Visakhapatnam</td>
+            <td>21.0</td>
+            <td>78</td>
+            <td>15.5</td>
+            <td>27.9</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:26</td>
+        </tr>
+        
+        <tr >
+            <td>Anakapalli</td>
+            <td>21.0</td>
+            <td>78</td>
+            <td>15.5</td>
+            <td>29.6</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:28</td>
+        </tr>
+        
+        <tr >
+            <td>Vizianagaram</td>
+            <td>19.5</td>
+            <td>82</td>
+            <td>13.3</td>
+            <td>27.6</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:29</td>
+        </tr>
+        
+        <tr >
+            <td>Srikakulam</td>
+            <td>20.2</td>
+            <td>88</td>
+            <td>15.2</td>
+            <td>27.6</td>
+            <td><strong>0%</strong></td>
+            <td>2025-12-23 20:29:31</td>
+        </tr>
+        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><i class="fas fa-database"></i> Data Source: Open-Meteo API | No API Key Required</p>
+            <p><i class="fas fa-info-circle"></i> <strong>Note:</strong> All temperatures in Celsius. Rain probability indicates chance of precipitation.</p>
+            <p><i class="fas fa-sync-alt"></i> <span id="countdown">Auto-refresh in: 10:00 minutes</span></p>
+            
+            <div class="button-group">
+                <button class="refresh-btn" onclick="location.reload()">
+                    <i class="fas fa-redo"></i> Refresh Dashboard
+                </button>
+                <button class="export-btn" onclick="exportToCSV()">
+                    <i class="fas fa-download"></i> Export as CSV
+                </button>
+            </div>
+            
+            <p class="deadline">
+                Made for Weather Dashboard Challenge ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Deadline: 10PM Wednesday, 24 Dec 2025
+            </p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
